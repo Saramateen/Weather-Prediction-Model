@@ -20,7 +20,6 @@
   <a href="#-interface-preview">Preview</a> •
   <a href="#-highlights">Highlights</a> •
   <a href="#-atmospheric-regimes">Regimes</a> •
-  <a href="#-architecture">Architecture</a> •
   <a href="#-technical-specs--structure">Specs & Structure</a> •
   <a href="#-run-locally">Run Locally</a>
 </p>
@@ -81,17 +80,6 @@
 
 ---
 
-## ⚙️ Architecture
-
-```mermaid
-flowchart LR
-    A["🎚️ 4 Sensor Sliders<br/>& Quick Presets"] --> B{"🛡️ Thermal<br/>Guardrail"}
-    B -- "Min > Max" --> C["⚠️ Inline Alert"]
-    B -- "Valid" --> D["🧠 Cached Model<br/>wp.pkl (LR)"]
-    D --> E["🌤️ Volumetric Stage<br/>+ Adaptive Theme"]
-    D --> F["📊 Bento Telemetry<br/>& Probability Matrix"]
-```
-
 ---
 
 ## 📂 Technical Specs & Structure
@@ -142,25 +130,13 @@ Weather_Prediction_Model/
 Make sure **Python 3.11+** is installed, then run:
 
 ```bash
-# 1. Clone the repository
-git clone [https://github.com/](https://github.com/Saramateen/Weather-Prediction-Model)
-cd Weather_Prediction_Model
+git clone [https://github.com/Saramateen/Weather-Prediction-Model.git](https://github.com/Saramateen/Weather-Prediction-Model.git)
+cd Weather-Prediction-Model
 
-# 2. (Recommended) Create & activate a virtual environment
-# Windows:
-python -m venv venv
-venv\Scripts\activate
-# macOS / Linux:
-# python3 -m venv venv && source venv/bin/activate
-
-# 3. Install pinned dependencies
 pip install -r requirements.txt
-
-# 4. Launch the application
 streamlit run main.py
 ```
 
-Open the local URL printed in your terminal (default: `http://localhost:8501`) in your browser.
 
 <br/>
 
