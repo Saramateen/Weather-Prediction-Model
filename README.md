@@ -131,6 +131,7 @@ Make sure **Python 3.11+** is installed, then run:
 
 ```bash
 git clone [https://github.com/Saramateen/Weather-Prediction-Model.git](https://github.com/Saramateen/Weather-Prediction-Model.git)
+
 cd Weather-Prediction-Model
 
 pip install -r requirements.txt
